@@ -39,17 +39,28 @@ Once the OCI instance has been fully deployed and provisioned, attempt to SSH in
 ssh -i ~/.ssh/oci_key opc@COMPUTE_INSTANCE_IP
 ```
 
-## Ansible 
+## Ansible things to Note
 
 ### Tips
 - Install [`prettier`](https://prettier.io/) to auto format your Ansible playbooks. This will ensure your playbooks are syntatically correct and save you a TON of headaches!
 -  DigitalOcean has a thorough Ansible tutorial series that with some helpful commands that can assist you in trouble shooting, configuration management etc:  [How To Manage Remote Servers with Ansible](https://www.digitalocean.com/community/tutorial-series/how-to-manage-remote-servers-with-ansible)
+
+Ansible 2.18 is not compatible with this Oracle 8 Linux Python version, will have to downgrade Ansible
+```go
+pipx install ansible-core==2.16.8
+```
+
+Ensure the Ansible tools are available in your `$PATH`
+```go
+pipx ensurepath
+```
 
 
 Test Ansible playbook
 ```go
 ansible-playbook get_stager.yml --ask-become-pass
 ```
+
 
 ## Execution Workflow
 
