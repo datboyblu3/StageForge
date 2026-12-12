@@ -58,7 +58,6 @@ variable "source_id" {
   description = "Source id image of compute instance"
 }
 
-
 variable "pub_key" {}
 
 variable "pvt_key" {}
@@ -66,3 +65,5 @@ variable "pvt_key" {}
 variable "dir" {}
 
 variable "kms_ocid" {}
+
+variable "secret_enable_auto_generation"{}
