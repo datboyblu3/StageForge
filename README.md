@@ -36,8 +36,9 @@ ssh-keygen -t RSA -b 4096 -f ~/.ssh/oci_key
 1. Clone the repository and change into the directory
 
 ```go
-https://github.com/datboyblu3/Terraform-OCI-Sliver
-cd Terraform-OCI-Sliver
+git clone https://github.com/datboyblu3/StageForge
+
+cd StageForge
 ```
 
 2. Initialize Terraform to configure the OCI provider
