@@ -1,3 +1,4 @@
+
 # StageForge
 
 <img width="1774" height="887" alt="StageForge_Black" src="https://github.com/user-attachments/assets/924977a9-3744-4c0a-888c-6de141cfcb31" />
@@ -16,7 +17,8 @@ The goal of this PoC is to provide red teams and penetration testers with an aut
 - **Operational efficiency**, reducing the manual effort required to set up C2 infrastructure.
 - **CI/CD pipeline compromise**, enabling deeper attacks within trusted environments.
 
-<img width="1603" height="2329" alt="sato" src="https://github.com/user-attachments/assets/5491f839-9fe0-481e-a375-f75962e96df7" />
+
+<img width="1274" height="2016" alt="Drawing 2025-07-25 23 03 02 excalidraw" src="https://github.com/user-attachments/assets/fa60a0f6-f777-4a76-98a3-bde1783037e1" />
 
 
 ## Requirements
