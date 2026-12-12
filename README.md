@@ -75,7 +75,7 @@ ansible-playbook get_stager.yml --ask-become-pass
 ```
 
 
-## SliverC2 Commands
+## Sliver C2
 
 Tutorial Series: **[Sliver.sh](https://sliver.sh/)**
 
