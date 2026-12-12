@@ -1,6 +1,7 @@
-# THB: The Homegrown Beacon
+# StageForge
 
-<img width="1440" height="1134" alt="image" src="https://github.com/user-attachments/assets/3f2992f1-fff4-4f2a-ba2e-da142e32fbbd" />
+<img width="1774" height="887" alt="StageForge_Black" src="https://github.com/user-attachments/assets/924977a9-3744-4c0a-888c-6de141cfcb31" />
+
 
 
 
