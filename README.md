@@ -46,7 +46,7 @@ cd StageForge
 terraform init
 ```
 
-3. Create the Terraform deployment. This will display what changes will be made
+3. Create the Terraform deployment plan. This will display what changes will be made
 ```go
 terraform plan
 ```
