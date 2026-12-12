@@ -4,18 +4,16 @@
 <img width="1774" height="887" alt="StageForge_Black" src="https://github.com/user-attachments/assets/924977a9-3744-4c0a-888c-6de141cfcb31" />
 
 
-
-
 ## Overview
-This proof of concept (PoC) demonstrates the automation of red team infrastructure provisioning in Oracle Cloud Infrastructure (OCI) using Terraform and Ansible. The deployment facilitates the rapid creation of adversary-simulated environments by provisioning multiple compute instances with automated Sliver beacons.
+StageForge is an Infrastructure-as-Code (IaC) proof of concept for cloud-based red team infrastructure research. It combines Oracle Cloud Infrastructure (OCI), Terraform, Ansible, and Sliver to explore repeatable infrastructure provisioning, configuration management, and staged implant delivery in authorized adversary-emulation laboratories.
 
 ## Purpose
-The goal of this PoC is to provide red teams and penetration testers with an automated approach to deploying command and control (C2) infrastructure. By leveraging Infrastructure as Code (IaC) principles, this setup allows for:
-- **Scalable and repeatable** red team operations.
-- **Automated provisioning** of cloud-based attack infrastructure.
-- **Stealthy deployments** by dynamically spinning up and destroying attacker-controlled assets.
-- **Operational efficiency**, reducing the manual effort required to set up C2 infrastructure.
-- **CI/CD pipeline compromise**, enabling deeper attacks within trusted environments.
+StageForge explores the intersection of offensive security engineering, cloud engineering, and DevSecOps. Its objectives are to:
+- Establish reproducible cloud-based security research environments.
+- Reduce manual infrastructure provisioning and configuration effort.
+- Study staged delivery as a distinct concept from beacon-based communications.
+- Evaluate infrastructure configuration, security telemetry, and lifecycle management.
+- Provide a foundation for controlled experiments and future infrastructure validation research.
 
 
 <img width="1274" height="2016" alt="Drawing 2025-07-25 23 03 02 excalidraw" src="https://github.com/user-attachments/assets/fa60a0f6-f777-4a76-98a3-bde1783037e1" />
